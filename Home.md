@@ -19,3 +19,6 @@
 ## Documentation
 * http://emberjs.com/guides
 * http://emberjs.com/api
+
+## Tools
+* Ember Inspector for Chrome (http://goo.gl/5X0ze9)
