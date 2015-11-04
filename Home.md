@@ -21,6 +21,5 @@
 * http://emberjs.com/api
 
 ## Tools
-* Ember Inspector for Chrome (http://goo.gl/5X0ze9)
-    Settings/Extensions/Ember Inspector/Allow Access to File URLs
-
+* Ember Inspector for Chrome (http://goo.gl/5X0ze9), then do Settings/Extensions/Ember Inspector/Allow Access to File URLs
+* Ember Inspector for FireFox (http://addons.mozilla.org/en-US/firefox/addon/ember-inspector)
